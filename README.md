@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Filip 👋
 
-<!--
-**AdamczakF/AdamczakF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 2d year Computer Science student at **Trinity College Dublin**, on the five-year integrated master's. I work on **cloud, identity and infrastructure**, and build things for the fun of it.
 
-Here are some ideas to get you started:
+**What I'm working on**
+- 🏠 A homelab with Active Directory, Hyper-V and remote access through Cloudflare Tunnel
+- 🔐 A two-tier internal PKI (offline root CA, online AD CS subordinate)
+- 🛡️ Zero Trust access with Cloudflare Access, WARP + Gateway, and Entra ID as the identity provider
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools I use:** Entra ID · Active Directory · AD CS · Cloudflare Zero Trust & Workers · Windows Server · Hyper-V · PowerShell · Java
+
+**Featured repos**
+- [access-block](https://github.com/AdamczakF/access-block): custom block pages for Cloudflare Access and Gateway policies
+- [SimplePayrollSystem](https://github.com/AdamczakF/SimplePayrollSystem): a console payroll app in Java
+- [Team-22-Programming-Project](https://github.com/AdamczakF/Team-22-Programming-Project): airline data dashboard, built by a team of five that I led
+
+<!-- Add homelab and pki-lab here once they're public -->
+
+**Find me:** [LinkedIn](https://www.linkedin.com/in/adamczak-f/) · [filipadamczak.com](https://filipadamczak.com) · [CS Notes](https://docs.filipadamczak.com)
