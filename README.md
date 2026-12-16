@@ -14,6 +14,7 @@ I'm a 2d year Computer Science student at **Trinity College Dublin**, on the fiv
 - [SimplePayrollSystem](https://github.com/AdamczakF/SimplePayrollSystem): a console payroll app in Java
 - [Team-22-Programming-Project](https://github.com/AdamczakF/Team-22-Programming-Project): airline data dashboard, built by a team of five that I led
 
-<!-- Add homelab and pki-lab here once they're public -->
 
 **Find me:** [LinkedIn](https://www.linkedin.com/in/adamczak-f/) · [filipadamczak.com](https://filipadamczak.com) · [CS Notes](https://docs.filipadamczak.com)
+
+![GitHub Metrics](./github-metrics.svg)
