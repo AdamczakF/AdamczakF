@@ -20,10 +20,10 @@ I'm a 2d year Computer Science student at **Trinity College Dublin**, on the fiv
 <table>
   <tr>
     <td valign="top" width="50%">
-      <img src="./profile/stats.svg" alt="GitHub Stats" />
+      <img src="./profile/stats.svg?v=2" alt="GitHub Stats" />
     </td>
     <td valign="top" width="50%">
-      <img src="./profile/languages.svg" alt="Most Used Languages" />
+      <img src="./profile/languages.svg?v=2" alt="Most Used Languages" />
     </td>
   </tr>
 </table>
