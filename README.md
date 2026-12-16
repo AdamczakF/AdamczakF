@@ -17,4 +17,14 @@ I'm a 2d year Computer Science student at **Trinity College Dublin**, on the fiv
 
 **Find me:** [LinkedIn](https://www.linkedin.com/in/adamczak-f/) · [filipadamczak.com](https://filipadamczak.com) · [CS Notes](https://docs.filipadamczak.com)
 
-![GitHub Metrics](./github-metrics.svg)
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <img src="./profile/stats.svg" alt="GitHub Stats" />
+    </td>
+    <td valign="top" width="50%">
+      <img src="./profile/languages.svg" alt="Most Used Languages" />
+    </td>
+  </tr>
+</table>
+
