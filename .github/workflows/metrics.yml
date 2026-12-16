@@ -2,7 +2,6 @@ name: GitHub Metrics
 
 on:
   schedule:
-    # Runs every day at midnight UTC
     - cron: "0 0 * * *"
   workflow_dispatch:
 
@@ -19,8 +18,15 @@ jobs:
           base: header, activity, community, repositories, metadata
           config_timezone: Europe/Dublin
           config_twemoji: yes
+          config_display: columns
+          config_order: base.header, base.activity, base.repositories, base.community, languages
+          
+          # Include private repositories and commits
+          repos_affiliations: owner, collaborator, organization_member
+          
+          # Languages plugin (scans public + private repos)
           plugin_languages: yes
+          plugin_languages_indepth: yes
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
-          config_order: base.header, base.activity, base.repositories, base.community, languages
-          config_display: columns
+          plugin_languages_analysis_timeout: 15
